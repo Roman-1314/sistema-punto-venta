@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administracion de Clientes</title>
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+    <main>
+        <div class = "form-container" action="/insertar" method="POST">
+            <h1>Administracion de clientes</h1>
+            <p>Datos</p>
+            <form id="register-form">
+                <label for="id" class="sr-only">idCliente</label>
+                <input type="text" name="id" id="id" placeholder="id del cliente">
+                <label for="nombre" class="sr-only">NombreCompleto</label>
+                <input type="text" name="nombre" id="nombre" placeholder="nombre">
+                <label for="telefono" class="sr-only">Telefono</label>
+                <input type="text" name="telefono" id="telefono" placeholder="telefono">
+
+                <button type="submit" formaction="/insertar" name="btnInsertar" value="clientes" formmethod="POST">Insertar</button>
+                <button type="submit" formaction="/eliminar" name="btnEliminar" value="clientes" formmethod="POST">Eliminar por id</button>
+                <button type="submit" formaction="/actualizar" name="btnActualizar" value="clientes" formmethod="POST">Actualizar por id</button>
+
+            </form>
+        </div>        
+    </main>
+</body>
+</html>

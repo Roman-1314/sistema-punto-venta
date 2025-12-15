@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="/css/style.css">
+   
+</head>
+<body>
+    <header>
+    <main>
+        <div class = "form-container">
+            <h1>Registro de clientes</h1>
+            <p>Ingresa tus datos</p>
+            <form id="register-form" action="/registrar" method="POST">
+                <label for="user" class="sr-only">Cliente</label>
+                <input type="text" name="user" id="user" placeholder="Nombre del cliente">
+                <label for="telefono" class="sr-only">Telefono</label>
+                <input type="text" name="telefono" id="telefono" placeholder="Telefono">
+
+                <button type="submit">Registrar</button>
+                <br>
+                <a href="/menu">Volver</a>
+                <p class="error escondido">Error al registrarse</p>
+            </form>
+        </div>
+    </main>
+    </header>
+</body>
+</html>

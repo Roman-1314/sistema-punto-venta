@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width==device-width, initial-scale=1.0">
+    <title>caja</title>
+    <link rel="stylesheet" href="/css/styleCaja.css">
+</head>
+<body>
+    <header class="bn">
+        <div class="container">
+            <div class="usuario">Usuario</div>
+            <div class="reloj" id="clock">00:00:00</div>
+        </div>
+    </header>
+    <div class="containerX">
+        <div class="productos">
+            <input type="text" id="buscarProductos" placeholder="Buscar producto...">
+            
+            <table class="busqueda" id="resultadoBusqueda">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Código</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+        <div class="ticket">
+            <h3>Ticket</h3>
+            <table id="listaProductos">
+                <thead>
+                    <tr>
+                        
+                        <th>Nombre</th>
+                        <th>Cantidad</th>
+                        <th>Precio</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                </tbody>
+            </table>
+            <div class="total-section">
+                <h3>Total a Pagar:</h3>
+                <div id="total">0.00</div>
+            </div>
+            <div class="botones-section">
+                <button id="limpiar">Limpiar</button>
+                <button id="pagar">Pagar</button>
+            </div>
+        </div>
+    </div>
+    <script src="/js/caja.js"></script>
+</body>
+</html>

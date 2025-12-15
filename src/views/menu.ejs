@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Menu Principal</title>
+        <link rel="stylesheet" href="/css/styleMenu.css">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        
+    </head>
+    <body>
+            <nav>
+                <div class="sidebar close">
+                    <div class="logo-details">
+                      <i class="bx bx-menu" id="btn" ></i>
+                      <span class="logo_name"style="color:#ffff">Menu</span>
+                    </div>
+
+                    <i></i>
+
+                    <ul class="nav-links">
+                      <li>
+                        <a href="/caja">
+                          <i class="bx bx-grid-alt" ></i>
+                          <span class="link_name">Ventas</span>
+                        </a>
+                        <ul class="sub-menu blank">
+                          <li><a class="link_name" href="/caja">Ventas</a></li>
+                          <li><a href="/register">Rgistrar Cliente</a></li>
+                        </ul>
+                      </li>
+
+                      <li>
+                        <div class="iocn-link">
+                          <a href="/manageMenu">
+                            <i class="bx bxs-user-voice"></i>
+                            <span class="link_name">Administracion</span>
+                          </a>
+                          <i class="bx bxs-chevron-down arrow" ></i>
+                        </div>
+                        <ul class="sub-menu">
+                          <li><a class="link_name" href="/manageMenu">Administracion</a></li>
+                          <li><a href="/manageUsuarios">Usuarios</a></li>
+                          <li><a href="/manageEmpleados">Empleados</a></li>
+                          <li><a href="/manageClientes">Clientes</a></li>
+                          <li><a href="/manageVentas">Ventas</a></li>
+                          <li><a href="/manageVentaDetalle">Detalles de ventas</a></li>
+                          <li><a href="/manageProductos">Productos</a></li>
+                        </ul>
+                      </li>
+
+                      <li>
+                        <a href="/reports">
+                          <i class="bx bx-pie-chart-alt-2" ></i>
+                          <span class="link_name">Reportes</span>
+                        </a>
+                        <ul class="sub-menu blank">
+                          <li><a class="link_name" href="/reports">Reportes</a></li>
+                        </ul>
+                      </li>
+
+                    <div class="profile-details">
+                      <div class="profile-content">
+                        <img src="image/profile.jpg" alt="profileImg">
+                      </div>
+                      <div class="name-job">
+                        <div class="profile_name">Administrador</div>
+                        <div class="job">Web Desginer</div>
+                      </div>
+                      <i class="bx bx-log-out" ></i>
+                    </div>
+                  </li>
+                </ul>
+                  </div>
+                  <section id="dynamic-content">
+                    <style> html{ background: #272727;}</style>
+                  </section>
+                <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+                  <script>
+                      $(document).ready(function() {
+                          $('.nav-links a').click(function(event) {
+                              event.preventDefault();
+                              var pageUrl = $(this).attr('href');
+                              $('#dynamic-content').load(pageUrl);
+                          });
+                      });
+                  </script> 
+                <script src="/js/menu.js"></script>  
+            </nav>
+    </body>
+</html>

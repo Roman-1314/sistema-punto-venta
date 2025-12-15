@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administracion de Productos</title>
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+    <main>
+        <div class="container">
+
+            <div class = "form-container" action="/insertar" method="POST">
+                <h3>Ingresar productos</h3>
+                <form id="register-form">
+                    <label for="id" class="sr-only">idProducto</label>
+                    <input type="text" name="id" id="id" placeholder="id del producto">
+                    <label for="nombre" class="sr-only">NombreProducto</label>
+                    <input type="text" name="nombre" id="nombre" placeholder="nombre del producto">
+                    <label for="precio" class="sr-only">Precio</label>
+                    <input type="text" name="precio" id="precio" placeholder="precio">
+                    <label for="disp" class="sr-only">CantDisp</label>
+                    <input type="text" name="disp" id="disp" placeholder="cantidad disponible">
+    
+                    <button type="submit" formaction="/insertar" name="btnInsertar" value="productos" formmethod="POST">Insertar</button>
+                    <button type="submit" formaction="/eliminar" name="btnEliminar" value="productos" formmethod="POST">Eliminar por id</button>
+                    <button type="submit" formaction="/actualizar" name="btnActualizar" value="productos" formmethod="POST">Actualizar por id</button>
+
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

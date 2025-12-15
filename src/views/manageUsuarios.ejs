@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administracion de Usuarios</title>
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+    <main>
+        <div class = "form-container" action="/insertar" method="POST">
+            <h1>Administracion de usuarios</h1>
+            <p>Datos</p>
+            <form id="register-form">
+                <label for="id" class="sr-only">idUsuario</label>
+                <input type="text" name="id" id="id" placeholder="id del usuario">
+                <label for="nombre" class="sr-only">Nombre</label>
+                <input type="text" name="nombre" id="nombre" placeholder="nombre de usuario">
+                <label for="contra" class="sr-only">Contraseña</label>
+                <input type="text" name="contra" id="contra" placeholder="contraseña">
+                <label for="nivel" class="sr-only">Nivel</label>
+                <input type="text" name="nivel" id="nivel" placeholder="nivel de acceso">
+                <label for="idE" class="sr-only">idEmpleado</label>
+                <input type="text" name="idE" id="idE" placeholder="id del empleado relacionado">
+
+                <button type="submit" formaction="/insertar" name="btnInsertar" value="usuarios" formmethod="POST">Insertar</button>
+                <button type="submit" formaction="/eliminar" name="btnEliminar" value="usuarios" formmethod="POST">Eliminar por id</button>
+                <button type="submit" formaction="/actualizar" name="btnActualizar" value="usuarios" formmethod="POST">Actualizar por id</button>
+                
+            </form>
+        </div>
+    </main>
+</body>
+</html>

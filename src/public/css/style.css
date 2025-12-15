@@ -1,0 +1,86 @@
+html {
+    background-color: #242424;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+body{
+    margin: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 100svh;
+    font-size: large;
+}
+
+.container{
+    display: flex;
+    justify-content:center;
+    
+}
+
+.form-container{
+    width: 400px 200px;
+    background-color: rgb(222, 222, 222);
+    border-radius: 20px;
+    padding: 40px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form+p, form p{
+    text-align: center;
+}
+
+input, button{
+    border-radius: 7px;
+    border: unset;
+    padding: 15px 30px;
+    font-size: large;
+}
+
+button{
+    background-color:rgb(86, 86, 86);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.error{
+    color: rgb(255, 100, 100);
+}
+.escondido{
+    display: none;
+}
+
+.sr-only{
+    position: absolute;
+    left: -10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+
+ /* Estilos para la tabla */
+ table {
+    border-collapse: collapse;
+    width: 50%;
+    margin-left: 20px; /* Ajusta el margen izquierdo según sea necesario */
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    text-align: left;
+    padding: 8px;
+}
+
+th {
+    background-color: #f2f2f2;
+}

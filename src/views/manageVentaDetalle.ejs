@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administracion de VentaDetalle</title>
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+    <main>
+        <div class = "form-container" action="/insertar" method="POST">
+            <h1>Administracion de ventaDetalle</h1>
+            <p>Datos</p>
+            <form id="register-form">
+                <label for="idV" class="sr-only">idVenta</label>
+                <input type="text" name="idV" id="idV" placeholder="id de la venta">
+                <label for="idP" class="sr-only">idProducto</label>
+                <input type="text" name="idP" id="idP" placeholder="id del producto">
+                <label for="cantidad" class="sr-only">Cantidad</label>
+                <input type="text" name="cantidad" id="cantidad" placeholder="cantidad ordenada">
+                <label for="precio" class="sr-only">PrecioUnitario</label>
+                <input type="text" name="precio" id="precio" placeholder="precio del producto">
+
+                <button type="submit" formaction="/insertar" name="btnInsertar" value="ventaDetalle" formmethod="POST">Insertar</button>
+                <button type="submit" formaction="/eliminar" name="btnEliminar" value="ventaDetalle" formmethod="POST">Eliminar por id</button>
+                <button type="submit" formaction="/actualizar" name="btnActualizar" value="ventaDetalle" formmethod="POST">Actualizar por id</button>
+                
+            </form>
+        </div>
+    </main>
+</body>
+</html>
